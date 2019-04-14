@@ -1,6 +1,16 @@
 **Note** The communication log between ONPC application and Onkyo device may contain information (like Onkyo device ID) that shall not be published in Internet. Do not post or save this log on any public Internet resources!
 
-The communication log can be extracted as follows:
+**The first way: Using Developer Mode in the App**
+- Open "Settings" dialog and activate the "Developer options" an the end of the settings list
+- Go back to the App. An application menu (three dots on the left of toolbar) appears
+- In the App, start playing song from any source. Please DO NOT enter any account information/passwords when the "Developer options" are active!
+- Press the application menu button and select the menu "Latest logging"
+- Long press on the text and than press "Select All" from context menu
+- Copy this text in buffer ("Copy" from the context menu) and send it me per e-mail
+- Open "Settings" dialog again and DISABLE the "Developer options"
+"Developer options" are only available in the debug build installed from github. Logging collection is disabled in the release build published on GPlay or F-Droid.
+
+**The second way: using ABB**
 - You can use both: a real Android device (phone or tablet) or Android Emulator. The steps below describe how to collect log using a real device.
 - Activate "Developer Options" for your Android device as described in [this post](https://www.androidguys.com/tips-tools/how-to-enable-developer-options-on-your-android/) 
 - Ensure that you have ADB (Android Debug Bridge) on your PC. If not, install it as described [here](https://developer.android.com/studio/command-line/adb)
