@@ -8,6 +8,7 @@
 - Long press on the text and than press "Select All" from context menu
 - Copy this text in buffer ("Copy" from the context menu) and send it me per e-mail
 - Open "Settings" dialog again and DISABLE the "Developer options"
+
 "Developer options" are only available in the debug build installed from github. Logging collection is disabled in the release build published on GPlay or F-Droid.
 
 **The second way: using ABB**
