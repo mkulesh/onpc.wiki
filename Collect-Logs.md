@@ -1,9 +1,10 @@
 **Note** The communication log between ONPC application and Onkyo device may contain information (like Onkyo device ID) that shall not be published in Internet. Do not post or save this log on any public Internet resources!
 
 **The first way: Using Developer Mode in the App**
-- Open "Settings" dialog and activate the "Developer options" an the end of the settings list
-- Go back to the App. An application menu (three dots on the left of toolbar) appears
-- In the App, start playing song from any source. Please DO NOT enter any account information/passwords when the "Developer options" are active!
+- Download and install the latest nightly build, for example https://github.com/mkulesh/onpc/blob/autobuild/autobuild/onpc-v1.10-debug.apk 
+- Open "Settings" dialog and activate the "Developer options" at the end of the settings list
+- Go back to the App. An application menu (three dots on the right of toolbar) appears
+- In the App, perform the action that does not work as desired 
 - Press the application menu button and select the menu "Latest logging"
 - Long press on the text and than press "Select All" from context menu
 - Copy this text in buffer ("Copy" from the context menu) and send it me per e-mail
