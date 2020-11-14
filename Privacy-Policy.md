@@ -1,4 +1,4 @@
-_Effective date: December 03, 2019_
+_Effective date: November 01, 2020_
 
 mkulesh ("us", "we", or "our") operates the "Enhanced Controller for Onkyo and Pioneer" open source mobile application (the "Service").
 
