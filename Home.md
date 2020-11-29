@@ -3,3 +3,6 @@ Some time different connection problem are observed: the APP won't connect Onkyo
 
 ### How to Collect Application Log
 The nightly build of onpc logs all data exchange between the app and the receiver. In the release build (available from Google Play) this log is not activated. [This page](Collect-Logs) contains steps aimed to collect and save this log.
+
+### Support Older Pinoneer Models
+The app only supports modern Pioneer models. More details see on [this page](Support-Older-Pinoneer-Models).
