@@ -1,3 +1,5 @@
+We already know that following Pioneer models are not supported: VSX-529, VSX-830, VSX-924, VSX-1021, VSX-1121, SC-95, N-50, N-50a, N-70A
+
 Pioneer has two different versions of the network protocol used for the communication between 
 the receiver and remote app:
 - "External Command for CI": The first version that is a plain text protocol that was uses for older 
@@ -14,8 +16,6 @@ The difference between the message format and commands for these two protocols i
 The app supports currently Onkyo ISCP protocol only for two reasons:
 - Actual documentation about Pioneer receivers is not available
 - I have no older Pioneer model available for testing
-
-We already know that following Pioneer models are not supported: VSX-529, VSX-830, VSX-924, VSX-1021, VSX-1121, SC-95, N-50, N-50a, N-70A
 
 However, the app is open source and distributed under GPLv3 license. It is completely legal 
 to fork the app and expand communication protocol by Pioneer commands.
